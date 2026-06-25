@@ -7,7 +7,7 @@ StockZeo is a full paper-trading platform where users create an account, start w
 - Live app: [stockzeo.com](https://stockzeo.com)
 - Portfolio: [armaanare.com](https://armaanare.com)
 
-This sample focuses on the parts recruiters should be able to review safely: API shape, trade validation, portfolio math, database boundaries, market-data caching, rate limiting, challenge logic, and tests.
+This sample focuses on the parts that can be shared safely: API shape, trade validation, portfolio math, database boundaries, market-data caching, rate limiting, challenge logic, and tests.
 
 ## Engineering Highlights
 
